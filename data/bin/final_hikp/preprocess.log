@@ -1,0 +1,14 @@
+Namespace(no_progress_bar=False, log_interval=100, log_format=None, log_file=None, aim_repo=None, aim_run_hash=None, tensorboard_logdir=None, wandb_project=None, azureml_logging=False, seed=1, cpu=False, tpu=False, bf16=False, memory_efficient_bf16=False, fp16=False, memory_efficient_fp16=False, fp16_no_flatten_grads=False, fp16_init_scale=128, fp16_scale_window=None, fp16_scale_tolerance=0.0, on_cpu_convert_precision=False, min_loss_scale=0.0001, threshold_loss_scale=None, amp=False, amp_batch_retries=2, amp_init_scale=128, amp_scale_window=None, user_dir=None, empty_cache_freq=0, all_gather_list_size=16384, model_parallel_size=1, quantization_config_path=None, profile=False, reset_logging=False, suppress_crashes=False, use_plasma_view=False, plasma_path='/tmp/plasma', criterion='cross_entropy', tokenizer=None, bpe=None, optimizer=None, lr_scheduler='fixed', scoring='bleu', task='translation', source_lang='hi', target_lang='kp', trainpref='data/FinalParallel/train', validpref='data/FinalParallel/valid', testpref='data/FinalParallel/test', align_suffix=None, destdir='data/bin/final_hikp', thresholdtgt=0, thresholdsrc=0, tgtdict='data/fairseq_kphi/joint_dict.txt', srcdict='data/fairseq_kphi/joint_dict.txt', nwordstgt=-1, nwordssrc=-1, alignfile=None, dataset_impl='mmap', joined_dictionary=False, only_source=False, padding_factor=8, workers=4, dict_only=False)
+[hi] Dictionary: 36280 types
+[hi] data/FinalParallel/train.hi: 59362 sents, 664699 tokens, 0.0% replaced (by <unk>)
+[hi] Dictionary: 36280 types
+[hi] data/FinalParallel/valid.hi: 2000 sents, 19780 tokens, 6.15% replaced (by <unk>)
+[hi] Dictionary: 36280 types
+[hi] data/FinalParallel/test.hi: 2000 sents, 19402 tokens, 6.29% replaced (by <unk>)
+[kp] Dictionary: 36280 types
+[kp] data/FinalParallel/train.kp: 59362 sents, 647047 tokens, 10.1% replaced (by <unk>)
+[kp] Dictionary: 36280 types
+[kp] data/FinalParallel/valid.kp: 2000 sents, 18542 tokens, 9.57% replaced (by <unk>)
+[kp] Dictionary: 36280 types
+[kp] data/FinalParallel/test.kp: 2000 sents, 18258 tokens, 9.83% replaced (by <unk>)
+Wrote preprocessed data to data/bin/final_hikp

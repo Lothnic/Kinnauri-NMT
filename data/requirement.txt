@@ -1,0 +1,12 @@
+torch
+requests
+tqdm
+scipy
+fasttext
+faiss_cpu
+numpy
+gensim
+faiss
+scikit_learn
+indic-nlp-library
+morfessor
